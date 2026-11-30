@@ -2,7 +2,7 @@ OC.L10N.register(
     "files_external_ftp",
     {
     "FTP (Fly)" : "FTP (Fly)",
-    "Username" : "ชื่อผู้ใช้",
+    "Username" : "ชื่อผู้ใช้งาน",
     "Password" : "รหัสผ่าน",
     "Host" : "โฮสต์",
     "Root" : "รูท",
